@@ -1,0 +1,26 @@
+:root {
+  --mono:"IBM Plex Mono",monospace;
+  --accent:#c2f45e;
+  color-scheme:dark;
+}
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+html {scroll-behavior:smooth;scrollbar-color:#666 #09090b}
+body {margin:0;background:#09090b;color:#fffbf4;font:400 18px/1.45 "DM Sans Variable",sans-serif;letter-spacing:-.035em}
+::selection {color:#09090b;background:var(--accent)}
+h1,h2,h3,p {margin:0}
+h1,h2,h3 {font-weight:500;letter-spacing:-.078em;line-height:.98}
+h2 {font-size:clamp(56px,7.1vw,138px)}
+h3 {font-size:clamp(32px,3vw,60px)}
+a,button {display:inline-flex;align-items:center;justify-content:center;gap:.46em;text-decoration:none;color:inherit;transition:color .2s,background .2s,transform .25s}
+button,input {font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:0}
+button {cursor:pointer}
+button:hover,a:hover {color:var(--accent)}
+:focus-visible {outline:2px solid var(--accent);outline-offset:5px}
+svg.lucide {width:1.1em;height:1.1em;stroke-width:1.7;flex:none}
+nav {display:flex;align-items:center;gap:clamp(24px,3.1vw,68px);font-size:clamp(16px,1.38vw,24px)}
+nav a {min-height:44px}
+@media(prefers-reduced-motion:reduce) {
+  html {scroll-behavior:auto}
+  *,*::before,*::after {animation:none!important;transition:none!important}
+}

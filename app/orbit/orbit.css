@@ -1,0 +1,130 @@
+.orbit {--ink:#fffbf4;--bg:#09090b;--muted:#bcbcc2;--panel:#232620;--accent:#c2f45e;--blink:var(--bg);--bot:var(--accent);color-scheme:dark}
+.orbit ::selection {background:var(--accent);color:var(--bg)}
+.orbit .project-art {--pigment:var(--accent);--base:#141316;--line:color-mix(in srgb,var(--accent) 40%,var(--bg));--flash:var(--ink)}
+.orbit .art-station {--flash:var(--accent);--pigment:var(--ink)}
+.orbit input {accent-color:var(--accent)}
+.orbit #intro {min-height:100svh;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:84px var(--edge) 88px;position:relative;isolation:isolate}
+.orbit .ed-head {font:13px var(--mono);text-transform:uppercase;letter-spacing:.02em}
+.orbit-logo {width:clamp(46px,3.8vw,72px);min-height:44px}
+.orbit-logo svg {display:block;width:100%;height:auto}
+.orbit em {color:var(--accent)}
+.orbit em {font-family:"DM Serif Display",Georgia,serif; font-weight:400}
+.hero-art {grid-area:1/2;display:grid;justify-items:center;min-width:0}
+.hero-art .art-stage {position:relative;width:min(49vw,calc(100svh - 170px),1080px);aspect-ratio:1}
+.art-gesture {background-image:url("/orbit/model-orbit.webp")}
+.art-cascade {background-image:url("/orbit/model-cascade.webp")}
+.art-agents {background-image:url("/orbit/model-agents.webp")}
+.orbit-loader {display:none}
+@media(prefers-reduced-motion:no-preference) {
+ .hero-art .loading .orbit-loader {
+   position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;
+   color:#839069;background:var(--bg);animation:orbit-release .4s 4s forwards;
+ }
+ .orbit-loader svg {grid-area:1/1;width:18%;overflow:visible}
+ .orbit-loader .tracks {width:76%;animation:orbit-turn 9s linear infinite}
+ .orbit-loader circle {offset-path:path("M132 0 A132 59 0 1 1 -132 0 A132 59 0 1 1 132 0");animation:orbit-lap 2.25s linear infinite}
+ .orbit-loader g:nth-child(2) circle {animation-delay:-.75s}
+ .orbit-loader g:nth-child(3) circle {animation-delay:-1.5s}
+ .orbit-loader path:last-child {transform-box:fill-box;transform-origin:center;animation:orbit-turn 1.6s ease-in-out infinite}
+ .hero-art .rendered canvas {animation:orbit-unfold .68s cubic-bezier(.18,.78,.22,1) both}
+ .orbit-intro>:is(small,h1,p,.ed-links) {animation:orbit-rise .62s cubic-bezier(.2,.82,.32,1) backwards}
+ .orbit-intro h1 {animation-delay:.055s}
+ .orbit-intro p {animation-delay:.11s}
+ .orbit-intro .ed-links {animation-delay:.165s}
+}
+@keyframes orbit-turn {to{transform:rotate(360deg)}}
+@keyframes orbit-lap {to{offset-distance:100%}}
+@keyframes orbit-release {to{clip-path:circle(0%)}}
+@keyframes orbit-unfold {from{clip-path:circle(6%);transform:scale(.84) rotate(-5deg)}to{clip-path:circle(72%);transform:none}}
+@keyframes orbit-rise {from{clip-path:inset(0 0 100%);transform:translateY(16px)}to{clip-path:inset(-15%);transform:none}}
+.hero-picker {display:flex;justify-content:center;gap:5px;position:relative;margin-top:clamp(-50px,-2.3vw,-12px);flex-wrap:wrap}
+.hero-picker button {padding:10px clamp(8px,1vw,18px);font-size:clamp(13px,1vw,17px);min-height:42px;border-radius:22px;color:var(--muted)}
+.hero-picker [aria-pressed=true] {color:var(--bg);background:var(--accent)}
+.hero-picker [aria-pressed=true]:hover {color:var(--bg)}
+.orbit-intro {position:relative;pointer-events:none;min-width:0}
+.orbit-intro .ed-links {pointer-events:auto;width:fit-content}
+.orbit small,.orbit .exhibit {font:clamp(11px,.93vw,16px)/1.5 var(--mono);letter-spacing:.05em;text-transform:uppercase}
+.orbit h1 {font-size:min(12.1vw,25svh,250px);line-height:1;font-weight:400;margin:.09em 0 .21em -.055em}
+.orbit h1 em {margin-left:-.09em}
+.orbit-intro p {max-width:min(18em,94%);font-size:clamp(20px,2vw,36px);letter-spacing:-.047em;line-height:1.22}
+.orbit-intro .ed-links {margin-top:40px}
+.orbit .exhibit {display:flex;align-items:center;gap:24px;position:absolute;bottom:36px;left:var(--edge);color:var(--muted)}
+.orbit .exhibit button {color:var(--accent);min-height:40px}
+.orbit #work {padding:10svh var(--edge);min-height:100svh;display:grid;grid-template-columns:.84fr 1.2fr;gap:7vw;align-items:center;background:#141316}
+.gallery-left h2 {margin:10px 0 48px;font-size:clamp(66px,8vw,156px)}
+.selection {display:grid;gap:6px}
+.selection button {display:grid;grid-template-columns:35px 1fr 30px;text-align:left;padding-block:11px;align-items:baseline;font-size:clamp(22px,2.35vw,43px);color:var(--muted);letter-spacing:-.05em}
+.selection button span {font:13px var(--mono)}
+.selection button span:last-child {font-size:26px;visibility:hidden}
+.selection button[aria-pressed=true] {color:var(--accent)}
+.selection button[aria-pressed=true] span:last-child {visibility:visible}
+.orbit-screen {height:clamp(250px,41svh,545px);display:grid;align-items:center;justify-items:start;animation:unfold .75s cubic-bezier(.2,.74,.2,1)}
+.orbit-screen .project-art {max-height:100%;min-height:0}
+@keyframes unfold {from{clip-path:inset(48% 0);transform:perspective(800px) rotateX(-25deg)}to{clip-path:inset(0);transform:none}}
+.orbit .summary {margin-top:30px}
+.orbit .summary h3 {font-size:clamp(36px,3.2vw,64px);margin:9px 0}
+.orbit .summary b {font:14px var(--mono);color:var(--accent)}
+.orbit .garden h3 {font-family:"DM Serif Display",serif;font-style:italic;color:var(--accent)}
+.orbit #background,.orbit #leadership {background:var(--panel)}
+.edition.orbit .call-relay {background:var(--accent);color:var(--bg);--bot:var(--bg);--blink:var(--accent)}
+.edition.orbit .call-relay:hover {background:var(--ink);color:var(--bg)}
+.orbit #client {background:#241f1b}
+.orbit #connect {position:relative}
+.orbit #connect .dedication {margin-top:clamp(48px,6vw,104px)}
+.orbit #connect h2 {font:italic clamp(96px,15vw,275px)/1 "DM Serif Display",serif;color:var(--accent)}
+.paper-plane {position:absolute;right:var(--edge);top:46%;translate:0 -50%;width:min(36vw,640px,65svh);flex-direction:column;color:var(--accent);gap:0}
+.paper-plane>svg {width:100%;overflow:visible}
+.paper-plane span {display:inline-flex;align-items:center;gap:9px;min-height:36px;font:13px var(--mono);letter-spacing:.035em;text-transform:uppercase}
+.glider {transform-origin:300px 180px;animation:glide 5s ease-in-out infinite}
+.flight-path {animation:flight 2.1s linear infinite}
+.paper-plane:is(:hover,:focus-visible) .flight-path {animation-duration:.75s}
+@keyframes glide {50%{transform:translate(8px,-11px) rotate(-3deg)}}
+@keyframes flight {to{stroke-dashoffset:-28}}
+@media(max-width:760px), (max-width:1050px) and (max-aspect-ratio:4/5){
+ .orbit #intro {display:flex;flex-direction:column;justify-content:center;align-items:stretch;padding:70px var(--edge) 86px}
+ .hero-art {margin:0 auto clamp(14px,2.7svh,30px);width:100%}
+ .hero-art .art-stage {width:min(88vw,42svh)}
+ .hero-picker {margin-top:-7px;gap:0}
+ .hero-picker button {padding:7px clamp(6px,2.2vw,16px);font-size:clamp(11px,3.4vw,16px)}
+ .orbit h1 {font-size:min(21vw,14svh,150px)}
+ .orbit-intro p {font-size:clamp(18px,4vw,25px);max-width:24em}
+ .orbit-intro .ed-links {margin-top:clamp(16px,3svh,30px)}
+ .orbit .exhibit {bottom:17px}
+}
+@media(max-width:760px){
+ .paper-plane {position:static;translate:none;width:fit-content;margin-top:20px;flex-direction:row;gap:8px}
+ .paper-plane>svg {width:64px}
+ .paper-plane span {font-size:12px}
+ .orbit .ed-head {font-size:10px}
+ .orbit #connect h2 {font-size:min(20vw,112px)}
+ .orbit .exhibit span {display:none}
+ .orbit .exhibit {gap:12px}
+ .orbit #work {grid-template-columns:1fr;gap:32px;padding-block:65px}
+ .gallery-left h2 {margin-bottom:22px}
+ .selection {display:flex;flex-wrap:wrap;gap:9px}
+ .selection button {display:block;font-size:16px;padding:7px 11px;background:var(--panel);border-radius:20px}
+ .selection button span {display:none}
+ .orbit-screen {height:49vw}
+}
+@media(max-height:700px) and (max-width:520px){
+ .hero-art .art-stage {width:clamp(138px,calc(100svh - 436px),260px)}
+ .orbit #intro {padding-block:62px 72px}
+ .orbit-intro small {font-size:clamp(9px,2.75vw,11px)}
+ .orbit .exhibit {bottom:10px}
+ .orbit h1 {font-size:min(19vw,11svh)}
+ .orbit-intro p {font-size:17px}
+}
+@media(min-width:521px) and (max-height:580px) and (orientation:landscape){
+ .orbit #intro {display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:56px var(--edge) 52px}
+ .orbit .ed-head {padding-block:6px}
+ .hero-art {margin:0}
+ .hero-art .art-stage {width:min(42vw,max(160px,calc(100svh - 143px)))}
+ .hero-picker {margin:0;gap:0;flex-wrap:nowrap}
+ .hero-picker button {font-size:clamp(10px,1.6vw,13px);padding:5px .55em;min-height:35px;white-space:nowrap}
+ .orbit h1 {font-size:min(11vw,17svh)}
+ .orbit-intro small {font-size:clamp(9px,1.25vw,11px)}
+ .orbit-intro p {font-size:clamp(16px,2.15vw,20px)}
+ .orbit-intro .ed-links {gap:12px;margin-top:15px;font-size:13px}
+ .orbit-intro .cta {font-size:13px;padding:10px 14px}
+ .orbit .exhibit {bottom:5px}
+}

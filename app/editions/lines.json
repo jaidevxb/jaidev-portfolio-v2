@@ -1,0 +1,14 @@
+{
+  "orbit": "Hi, I’m Sha. Jaidev built me to show you around. He writes the code. I get to do the talking.",
+  "reclaim": "A payment fails. Trying again sounds reasonable, unless the card has expired. Reclaim figures out what went wrong first. In a hundred-payment simulation, it recovered 85 percent of the money at risk.",
+  "station": "In Antarctica, a diesel generator also heats the building. Switch it off, and now you need a boiler. Jaidev’s team built a simulator that accounts for both.",
+  "meter": "A request times out. You try again. Did you just pay twice? Not with this engine. It records one charge, even if the same request arrives again.",
+  "flowers": "Jaidev grows flowers in Python. Each petal is made of tiny characters, drawn one frame at a time. No watering required.",
+  "offline": "Hands in, speech out. Sign Link recognizes over a hundred and fifty Indian Sign Language gestures. The whole thing runs offline, which is more than I can say for most of my friends.",
+  "outage": "Cascade Sentinel spotted a simulated collapse an hour and forty-five minutes early. Then it traced everything back to one configuration change.",
+  "journey": "At Covenant Code he works on Agentry. He’s shipped more than fifty features, from real-time chat in the mobile app to the billing system that pays publishers.",
+  "goodbye": "That’s my tour. If you want to talk to the human, I’ve left his contact details right here.",
+  "selected": "I picked five projects. There’s a payment agent, a sign recognizer, an outage detector, an Antarctic station and a learning platform.",
+  "how": "I’m Sha, the portfolio guide. I match questions to Jaidev’s notes with MiniLM and play recorded answers. I can also take you directly to his work.",
+  "hello": "Jaidev is an AI and software engineer based in Coimbatore. He builds computer vision systems, agents and the infrastructure behind them. I’m Sha, his much smaller colleague."
+}

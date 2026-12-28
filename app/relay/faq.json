@@ -1,0 +1,172 @@
+[
+  {
+    "id":"greeting","section":"home",
+    "examples":["Hello there","How are you doing?","Good afternoon","Hi Sha","How are you?","Hey there"],
+    "text":"Hi, I’m Sha. I’m doing well, thanks! Want to see some projects or hear about the person behind them?"
+  },
+  {
+    "id":"purpose","section":"home",
+    "examples":["What can you do?","What is your purpose?","What is this?","What can you help me with?","Can I ask you anything?"],
+    "text":"I can give you a tour, explain a project, or help you find work experience and contact details. I’m a portfolio guide, not a general search engine."
+  },
+  {
+    "id":"leisure","section":"home",
+    "examples":["What is his hobby?","What does he do in his free time?","Does he do creative coding?","What does he do outside work?"],
+    "text":"One of his side projects is Digital Flowers. He uses Python to turn thousands of tiny characters into animated lilies, tulips and lotuses."
+  },
+  {
+    "id":"now","section":"experience",
+    "examples":["What is he doing now?","Where does he work now?","Is he employed?","What is his current role?"],
+    "text":"He’s a software engineering intern at CovenantCode, working on the Agentry marketplace. He’s also studying at Government College of Technology."
+  },
+  {
+    "id":"usesai","section":"home",
+    "examples":["How does he use AI?","What does he do with AI?","What AI projects has he built?","How does he apply machine learning?"],
+    "text":"He uses computer vision to recognize hand gestures and AI agents to make decisions, like whether to retry a failed payment. He also builds the apps and APIs around those models."
+  },
+  {
+    "id":"clarify","section":"home",
+    "examples":["Can you be more specific?"],
+    "text":"I’m not sure which part you mean. Are you asking about his projects, his experience, or how I work?"
+  },
+  {
+    "id":"copilot","section":"home",
+    "examples":["Which AI assistant did Jaidev use?","What AI coding tool did he use for this website?","Who helped him code the portfolio?","Was this made with GitHub Copilot?","Did he use ChatGPT or Claude to build this portfolio?"],
+    "text":"Jaidev used GitHub Copilot CLI to help build this portfolio. I’m Sha, the guide you’re talking to on the site."
+  },
+  {
+    "id":"sha","section":"home",
+    "examples":["Who are you?","What is your name?","Who is Sha?","Which assistant am I talking to?","What can I ask you?"],
+    "text":"Hi, I’m Sha. Jaidev built me to show you around. Ask me about his projects, internships, or campus life."
+  },
+  {
+    "id":"model","section":"home",
+    "examples":["What model powers Sha?","How does the AI assistant work?","Are your responses generated live?","How did you make the voice?","Is this chatbot running on GPT?"],
+    "text":"I use MiniLM to match questions to written answers. The voice clips were made with Kokoro. I don’t generate new claims about Jaidev."
+  },
+  {
+    "id":"site","section":"home",
+    "examples":["How was this portfolio made?","What framework does this site use?","How are the 3D animations rendered?","What is this website built with?","What runs in my browser?"],
+    "text":"The portfolio runs on Next.js, React and TypeScript. Three.js renders interactive scenes in the browser, with still artwork for devices without WebGL."
+  },
+  {
+    "id":"availability","section":"contact",
+    "examples":["Is Jaidev available for work?","When can he join?","Is he looking for internships?","Can I hire him for freelance work?","Is he open to relocation or remote work?"],
+    "text":"I don’t have a confirmed start date, work arrangement or availability. The best way to check is to send Jaidev the role or book a call."
+  },
+  {
+    "id":"email","section":"contact",
+    "examples":["What is his email address?","How do I reach him?","Where can I send a job description?","Can I contact Jaidev?"],
+    "text":"Email Jaidev at jaidevcoder@gmail.com. You can also use the calendar link to pick a time to talk."
+  },
+  {
+    "id":"github","section":"contact",
+    "examples":["Where is his GitHub?","Where can I see source code?","Does he have public repositories?","What is his GitHub username?"],
+    "text":"His GitHub handle is jaidevxb. Reclaim, HIMSHAKTI and the FlyRank billing capstone all have public source code."
+  },
+  {
+    "id":"teams","section":"experience",
+    "examples":["What did he build himself?","What was his contribution to Agentry?","What was his role on the marketplace?","What did he own at CovenantCode?"],
+    "text":"On Agentry, Jaidev built billing and publisher payouts, designed the agent review lifecycle and worked on real-time chat. His changes spanned the mobile app, publisher console and backend."
+  },
+  {
+    "id":"review","section":"experience",
+    "examples":["How does agent review work?","What happens before an agent goes live?","Did he build any moderation tools?","How are agent submissions tested?"],
+    "text":"He built a workflow from draft to review, testing and publication. It includes a management console, tester pools and locked listings so the version being reviewed stays put."
+  },
+  {
+    "id":"chat","section":"experience",
+    "examples":["How did he build real-time chat?","Has he used WebSockets?","How did notifications work?","Which models did he integrate in Agentry?"],
+    "text":"He built WebSocket chat with delivery across devices and Firebase push notifications. He also integrated text and image models through OpenRouter and fal.ai."
+  },
+  {
+    "id":"retries","section":"experience",
+    "examples":["How did he avoid double charges?","What if a usage request is retried?","What does idempotency mean in his billing project?","How does the engine handle duplicate requests?"],
+    "text":"In his FlyRank capstone, each tenant and request key pair must be unique in the database. A repeated request can’t record the same billable event twice."
+  },
+  {
+    "id":"quota","section":"experience",
+    "examples":["How are quotas enforced?","Did the capstone charge real cards?","Did he use Stripe?","How did he handle subscription updates?"],
+    "text":"The FlyRank engine checks quota in the transaction that records usage. Subscription changes come from verified, deduplicated Stripe events. The capstone uses test mode."
+  },
+  {
+    "id":"testing","section":"experience",
+    "examples":["How does he test his projects?","What evidence is there for reliability?","How many tests does the billing engine have?","Can I run the tests offline?"],
+    "text":"The FlyRank capstone documents 84 tests that run without a Stripe account or external database. The Cascade team also checked its detector against over 200 randomized incidents."
+  },
+  {
+    "id":"recovery","section":"reclaim",
+    "examples":["How does Reclaim decide to retry?","Why not retry every failed payment?","What does Reclaim do if a customer says no?","How does the recovery agent handle expired cards?"],
+    "text":"Reclaim chooses a response based on the failure. It can request a new card, wait, escalate to a person or stop. It doesn’t retry expired cards or override a refusal."
+  },
+  {
+    "id":"benchmark","section":"reclaim",
+    "examples":["How much did Reclaim recover?","Was the recovered money real?","How did he measure the recovery agent?","What was the baseline for Reclaim?"],
+    "text":"On the same hundred-payment test batch, Reclaim recovered 85 percent of the amount at risk, versus 45 percent from blind retries. These are benchmark results, not live merchant revenue."
+  },
+  {
+    "id":"limitations","section":"signlink",
+    "examples":["Can SignlinkAI translate complete sentences?","What are the limitations of sign recognition?","Does it understand continuous signing?","Does it recognize American Sign Language?"],
+    "text":"SignlinkAI recognizes individual Indian Sign Language gestures. It’s not a continuous sentence translator. The reported latency is for model inference, not the entire camera-to-speech loop."
+  },
+  {
+    "id":"privacy","section":"signlink",
+    "examples":["Does SignlinkAI upload video?","Does the camera need an internet connection?","Why make gesture recognition offline?","How does the offline speech system work?"],
+    "text":"The camera frames stay on the device. OpenCV captures the gesture, a local network identifies it, and an offline speech engine reads the label. No connection is needed after setup."
+  },
+  {
+    "id":"trace","section":"cascade",
+    "examples":["How did Cascade find the root cause?","How does Cascade avoid false alarms?","What about traffic spikes?","How does the outage detector reject a decoy?"],
+    "text":"The team compared each service against its own load-adjusted baseline. Sustained slowdowns were traced through the dependency graph, then eight checks helped separate the real change from a decoy."
+  },
+  {
+    "id":"fuel","section":"station",
+    "examples":["Is HIMSHAKTI deployed in Antarctica?","How is station fuel simulated?","How long does the energy simulation run?","What energy sources does the model use?"],
+    "text":"It’s a browser simulation, not a live deployment. It models wind, solar, batteries, diesel and heating hour by hour over a year, then reports days of fuel remaining."
+  },
+  {
+    "id":"ceramics","section":"client",
+    "examples":["What is HJ Ceramics?","Who did he design HJ Ceramics for?","What did he build for a client’s college project?","Who designed the ceramics website?","Show me the ceramic shop."],
+    "text":"HJ Ceramics started as a college project for a client and became one of his favourite builds. Try spinning a piece and switching the painted pattern."
+  },
+  {
+    "id":"aws","section":"leadership",
+    "examples":["What did he do with AWS?","Was Jaidev an Amazon employee?","What is his AWS leadership role?","What is the student builder program?"],
+    "text":"Jaidev is an AWS Student Builder Campus Leader and Group Leader. These are community leadership roles, not employment at Amazon."
+  },
+  {
+    "id":"google","section":"leadership",
+    "examples":["Did he work for Google?","Was he a Google student ambassador?","What is his Gemini role?","Which Google program was he in?"],
+    "text":"Jaidev is a Google Student Ambassador for Gemini. That’s a student program, distinct from a job at Google."
+  },
+  {
+    "id":"hcl","section":"leadership",
+    "examples":["Is he an HCLTech ambassador?","Which founding cohort was he part of?","What was his role at HCL?","Does he work at HCLTech?"],
+    "text":"He joined the founding cohort of the HCLTech Campus Ambassador program. It’s a campus role, not an engineering job at HCLTech."
+  },
+  {
+    "id":"campus","section":"leadership",
+    "examples":["What does he do at the coding club?","Is he a placement representative?","What is gSARC?","What leadership roles does he hold at GCT?"],
+    "text":"He’s vice president of the Coding Club, website handler for the Student Journalist Council of GCT, a placement representative and a technocrat in the GCT Student Alumni Relationship Cell."
+  },
+  {
+    "id":"sjc","section":"leadership",
+    "examples":["What is SJC GCT?","What does he do at SJC?","Which council website does he handle?"],
+    "text":"SJC stands for the Student Journalist Council of GCT. He serves as its website handler."
+  },
+  {
+    "id":"language","section":"about",
+    "examples":["Which programming languages does he use?","Can he write C++?","Does he know Java?","What languages can he code in?"],
+    "text":"His toolkit includes Python, TypeScript, JavaScript, Dart, Java, SQL, C and C plus plus. He uses Python for machine learning and Dart for Flutter."
+  },
+  {
+    "id":"learning","section":"archive",
+    "examples":["Has he built a transformer?","How did he learn machine learning?","Has he built GPT from scratch?","What was his NeetCode project?"],
+    "text":"He assembled a small GPT from his NeetCode machine learning coursework. The public repository covers self-attention, multiple attention heads, normalization and transformer blocks."
+  },
+  {
+    "id":"rag","section":"archive",
+    "examples":["Has he worked with RAG?","Does he have a document question answering project?","What is Finance RAG?","How does he cite data in answers?"],
+    "text":"His Finance RAG project answers questions about Infosys quarterly reports. Each answer points to a source file and page so the reader can check the evidence."
+  }
+]

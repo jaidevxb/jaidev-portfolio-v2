@@ -1,0 +1,46 @@
+.orbit-opening {
+  position:fixed;inset:0;width:100%;height:100dvh;max-width:none;max-height:none;
+  margin:0;padding:0;border:0;overflow:hidden;background:var(--bg);color:var(--ink);
+  font:clamp(11px,1vw,15px)/1.3 var(--mono);letter-spacing:.07em;text-transform:uppercase;
+}
+.orbit-opening::backdrop {background:none}
+.orbit-opening[open] {display:grid;place-items:center;animation:open-curtain 2.25s cubic-bezier(.76,0,.19,1) both}
+html:has(.orbit-opening[open]) {overflow:hidden}
+.opening-field {display:grid;place-items:center;width:min(92vw,84svh,890px);aspect-ratio:1}
+.opening-field>* {grid-area:1/1}
+.opening-rings {width:100%;overflow:visible;animation:open-orbits 1.92s cubic-bezier(.4,0,.17,1) both}
+.opening-rings ellipse {fill:none;stroke:var(--accent);stroke-width:1;stroke-dasharray:1;animation:open-trail 1.65s ease-in-out both}
+.opening-rings g:nth-child(2) ellipse {animation-delay:.07s}
+.opening-rings g:nth-child(3) ellipse {animation-delay:.14s}
+.opening-rings circle {
+  fill:var(--accent);offset-path:path("M274 0 A274 116 0 1 1 -274 0 A274 116 0 1 1 274 0");
+  animation:open-dot 1.7s cubic-bezier(.38,.05,.35,.98) both;
+}
+.opening-rings g:nth-child(2) circle {animation-delay:.07s}
+.opening-rings g:nth-child(3) circle {animation-delay:.14s}
+.opening-mark {width:30%;animation:open-mark 1.9s cubic-bezier(.2,.87,.28,1) both}
+.opening-mark svg {display:block;overflow:visible}
+.opening-mark path:first-child {animation:open-left .7s .22s cubic-bezier(.16,.84,.32,1) both}
+.opening-mark path:nth-child(2) {animation:open-right .7s .22s cubic-bezier(.16,.84,.32,1) both}
+.opening-mark path:last-child {transform-box:fill-box;transform-origin:center;animation:open-star .62s .67s cubic-bezier(.2,1.55,.46,1) both}
+.opening-title {position:absolute;bottom:max(24px,5svh,env(safe-area-inset-bottom));min-height:44px;display:flex;align-items:center;left:var(--edge);gap:1em}
+.opening-title i {color:var(--accent)}
+.orbit-opening::after {content:"";position:absolute;inset:auto 0 0;height:5px;background:var(--accent);transform-origin:left;animation:open-streak .58s 1.32s ease-in-out both}
+@keyframes open-left {from{transform:translate(-54px,10px);clip-path:inset(0 0 100% 0)}to{transform:none;clip-path:inset(-5%)}}
+@keyframes open-right {from{transform:translate(54px,-10px);clip-path:inset(100% 0 0 0)}to{transform:none;clip-path:inset(-5%)}}
+@keyframes open-star {from{transform:scale(0) rotate(-170deg)}to{transform:none}}
+@keyframes open-mark {0%{scale:.72}63%,83%{scale:1}100%{scale:1.12}}
+@keyframes open-dot {from{offset-distance:0%}to{offset-distance:100%}}
+@keyframes open-trail {0%{stroke-dashoffset:1}56%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+@keyframes open-orbits {0%{transform:scale(.16) rotate(-90deg)}60%{transform:scale(1) rotate(0)}100%{transform:scale(1.3) rotate(35deg)}}
+@keyframes open-streak {from{scale:0 1}to{scale:1 1}}
+@keyframes open-curtain {0%,74%{transform:none}100%{transform:translateY(-101%)}}
+@media(prefers-reduced-motion:no-preference) {
+  .orbit:not(:has(:target)) .orbit-opening[data-pending] {
+    position:fixed;display:grid;place-items:center;z-index:20;pointer-events:none;
+    animation:open-curtain 2.25s cubic-bezier(.76,0,.19,1) both;
+  }
+}
+@media(max-width:420px) {
+  .opening-title {font-size:10px;gap:.6em}
+}
