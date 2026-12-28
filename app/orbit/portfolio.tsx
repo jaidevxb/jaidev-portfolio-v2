@@ -92,6 +92,7 @@ function Gallery() {
       </div>
       <div className="exhibit">
         <span>Drag to rotate</span>
+        <Opening><Monogram/></Opening>
         <button onClick={()=>g.say("orbit")}><AudioLines/> Hear Sha</button>
       </div>
     </section>
@@ -115,5 +116,5 @@ function Gallery() {
 }
 
 export default function OrbitPage(){
-  return <Companion><Opening><Monogram/></Opening><Gallery/></Companion>;
+  return <Companion><Gallery/></Companion>;
 }
