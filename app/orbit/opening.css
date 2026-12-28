@@ -25,10 +25,6 @@ html:has(.orbit-opening[open]) {overflow:hidden}
 .opening-mark path:last-child {transform-box:fill-box;transform-origin:center;animation:open-star .62s .67s cubic-bezier(.2,1.55,.46,1) both}
 .opening-title {position:absolute;bottom:max(24px,5svh,env(safe-area-inset-bottom));min-height:44px;display:flex;align-items:center;left:var(--edge);gap:1em}
 .opening-title i {color:var(--accent)}
-.orbit .exhibit .opening-audio {
-  position:absolute;bottom:max(24px,5svh,env(safe-area-inset-bottom));right:var(--edge);
-  width:44px;height:44px;font-size:20px;border-radius:50%;background:var(--panel)
-}
 .orbit .exhibit .opening-title {display:flex}
 .orbit-opening::after {content:"";position:absolute;inset:auto 0 0;height:5px;background:var(--accent);transform-origin:left;animation:open-streak .58s 1.32s ease-in-out both}
 @keyframes open-left {from{transform:translate(-54px,10px);clip-path:inset(0 0 100% 0)}to{transform:none;clip-path:inset(-5%)}}
@@ -48,10 +44,4 @@ html:has(.orbit-opening[open]) {overflow:hidden}
 }
 @media(max-width:420px) {
   .opening-title {font-size:10px;gap:.6em}
-}
-@media(prefers-reduced-motion:reduce) {
-  .orbit .replay-intro {display:none}
-}
-@media(max-width:360px) {
-  .orbit .exhibit {gap:10px;font-size:10px}
 }
