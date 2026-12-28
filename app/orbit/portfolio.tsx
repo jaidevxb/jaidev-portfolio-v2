@@ -75,9 +75,7 @@ function Gallery() {
   return <main>
     <section id="intro">
       <header className="ed-head">
-        <a href="#intro" className="orbit-logo" aria-label="Jaidev B home">
-          <Monogram/>
-        </a>
+        <Opening><Monogram/></Opening>
         <nav aria-label="Portfolio"><a href="#work">Work</a><a href="#background">Profile</a><ResumeLink>Résumé ↗</ResumeLink></nav>
         <a href="#connect">Contact ↗</a>
       </header>
@@ -92,7 +90,6 @@ function Gallery() {
       </div>
       <div className="exhibit">
         <span>Drag to rotate</span>
-        <Opening><Monogram/></Opening>
         <button onClick={()=>g.say("orbit")}><AudioLines/> Hear Sha</button>
       </div>
     </section>
